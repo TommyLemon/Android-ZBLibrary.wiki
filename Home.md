@@ -5,6 +5,7 @@ Multi dex files define Landroid/support/v4...
 
 方法1：
 解决app内依赖v7导致包重复引用：
+
 1)删除ZBLibrary依赖的
 android-support-v4.jar
 
